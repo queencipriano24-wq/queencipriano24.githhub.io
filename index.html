@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Dance Hub</title>
+<style>
+body{
+	background-image: 
+url("https://i.pinimg.com/736x/78/fe/9c/78fe9c343d83cf5731eeba8297b013a0.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-attachment: fixed;
+	margin: 0;
+	min-height: 100vh;
+}
+body{
+	margin:0;
+	padding:0;
+	font-size:20px;
+	}
+h1, h2, p {
+	margin:10px;
+	}
+
+ul.navbar {
+	list-style-type:none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	background-color: transparent  ;
+	position: sticky;
+	top:0;
+	}
+ul li.navbar{
+	float:left;
+	}
+ul li a {
+	display: block;
+	color: white;
+	text-align:center;
+	padding: 10px 14px;
+	text-decoration: none;
+	}
+ul li a:hover {
+	background-color: #caa9f3;
+	}
+ul li a.active {
+	background-color: transparent;
+	}
+.search{
+	width: 330px;
+	float: right;
+	margin-right:-15%;
+}
+
+.srch{
+	font-family: 'Times New Roman';
+	width: 200px;
+	height: 40px;
+	background: transparent;
+	border: 1px solid #caa9f3;
+	margin-top: -15%;
+	color: #fff;
+	border-right: none;
+	font-size: 16px;
+	float: left;
+	margin-left: -100%;
+	padding: 10px;
+	border-bottom-left-radius: 5px;
+	border-top-left-radius: 5px;
+}
+
+.btn{
+	width: 100px;
+	height: 40px;
+	background: #caa9f3;
+	border: 2px solid #caa9f3;
+	margin-top: -15%;
+	color: #fff;
+	font-size: 15px;
+	border-bottom-right-radius: 5px;
+	border-top-right-radius: 5px;
+	float: right;
+	margin-right: 110%;
+}
+
+.btn:focus{
+	outline: none;
+}
+
+.srch:focus{
+	outline: none;
+}
+
+ul li a.active {
+	background-color: none;
+	}
+.logo{
+	color:#caa9f3;
+	font-size:30px;
+	font-family: Cursive;
+	}
+
+.content{
+	width: 900px;
+	height: auto;
+	margin: auto;
+	color: #fff;
+	position: relative;
+	float: left;
+}
+
+.content .par{
+	padding-left:35px;
+	padding-bottom: 25px;
+	font-family: Arial;
+	letter-spacing: 1px;
+	line-height: 20px;
+	font-size: 20px;
+}
+
+.content h1{
+	font-family: 'Times New Roman';
+	font-size: 40px;
+	padding-left: 20px;
+	margin-top: 15px;
+	letter-spacing: 1px;
+}
+
+.content .cn{
+	width: 100px;
+	height: 35px;
+	background: #fff;
+	border: none;
+	margin-bottom: 15px;
+	margin-left: 30px;
+	font-size: 10px;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: .4s ease-in-out;
+}
+
+.content .cn a{
+	text-decoration: none;
+	color: #000;
+	transition: .3s ease-in-out;
+}
+
+.cn:hover{
+	background-color: #caa9f3;
+}
+
+.content span{
+	color: #caa9f3;
+	font-size: 60px;
+}
+
+.form{
+	width: 200px;
+	height: 350px;
+	background: linear-gradient(to top, rgba(0,0,0,0.8)50%, rgba(0,0,0,0.8)50%);
+	position: absolute;
+	top: 5%;
+	left: 90%;
+	border-radius: 5px;
+	padding: 25px;
+}
+
+.form h2{
+	width: 200px;
+	font-family: sans-serif;
+	text-align: center;
+	color: #caa9f3;
+	font-size: 13px;
+	background-color: #fff;
+	border-radius: 5px;
+	margin: 2px;
+	padding: 5px;
+}
+
+.form input{
+	width: 200px;
+	height: 20px;
+	background: transparent;
+	border-bottom: 1px solid #fff;
+	border-top: none;
+	border-right: none;
+	border-left: none;
+	color: #fff;
+	font-size: 10px;
+	letter-spacing: 1px;
+	margin-top: 30px;
+	font-family: sans-serif;
+}
+
+.form input:focus{
+	outline: none;
+}
+
+::placeholder{
+	color: #fff;
+	font-family: Arial;
+}
+
+.btnn{
+	width: 200px;
+	height: 30px;
+	background: #caa9f3;
+	border: none;
+	margin-top: 30px;
+	font-size: 15px;
+	border-radius: 9px;
+	cursor: pointer;
+	color: white;
+	transition: 0.4s ease-in-out;
+}
+
+.btnn:hover{
+	background: #fff;
+	color: #caa9f3;
+}
+
+.btnn a{
+	text-decoration: none;
+	color: #000;
+	font-weight: bold;
+}
+
+.form .link{
+	font-family: Arial;
+	font-size: 15px;
+	padding-top: 20px;
+	text-align: center;
+}
+
+.form .link a{
+	text-decoration: none;
+	color:#fff;
+}
+
+.liw{
+	padding-top: 10px;
+	padding-bottom: 5px;
+	text-align: center;
+}
+
+.icon a{
+	text-decoration: none;
+	color: #fff;
+}
+
+.icon ion-icon{
+	color: #fff;
+	font-size: 20px;
+	padding-left: 15px;
+	padding-top: 20px;
+	transition: 0.3s ease-in-out;
+}
+
+.icon ion-icon:hover{
+	color:#caa9f3;
+	
+}
+
+</style>
+
+</head>
+<body>
+	<div class="main">
+	  	     <div class="icon">
+	        <h2 class="logo">QaC</h2>
+	   	</div>
+	     <div class="menu">
+<ul class="navbar">
+<li class="navbar"><a class="active" href="index.html"><b><i>LOGO</i></a></li></b>
+<li class="navbar"><a href="a1_home.html"><b>HOME</a></li></b>
+<li class="navbar"><a href="a2_dance styles.html"><b>DANCE STYLES</a></li></b>
+<li class="navbar"><a href="a3_history.html"><b>HISTORY</a></li></b>
+<li class="navbar"><a href="a4_benefits.html"><b>BENEFITS</a></li></b>
+<li class="navbar"><a href="a5_dance tips.html"><b>DANCE TIPS</a></li></b>
+</ul>
+
+	</div>
+	</div>
+	<div class="search">
+	<input class="srch" type="search" name=" " placeholder="Type to text">
+	<a href="#"> <button class="btn">Search</button></a>
+	</div>
+
+	</div>
+	<div class="content">
+		<h1>The Art <br>Of Dance</br></h1>
+		<p class="par">Discover the beauty of dance!explore different styles,<br>slearn the basics, and understand how movement brings</br> people,cultures, and creativity together!.</p>
+		
+		<button class="cn"><a href="#">JOIN US</a></button>
+		
+		<div class="form">
+			<h2>Login Here</h2>
+			<input type="email" name="email" placeholder="Enter Email Here">
+			<input type="password" name=" " placeholder="Enter Password Here">
+			<button class="btnn"><a href="#">Login</button>
+
+		<p class="link">Don't have an account<br>
+		<a href="#">Sign up here </a></p>
+		<p class="liw">Log in with</p>	
+                 
+ 		<div class="icon">
+			<a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+			<a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+			<a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+			<a href="#"><ion-icon name="logo-google"></ion-icon></a>
+			<a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+		</div>
+			</div>
+		</div>
+	   </div>
+	</div>
+	<script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
